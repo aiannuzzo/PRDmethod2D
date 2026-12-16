@@ -9,7 +9,7 @@ The program is free for non-commercial research and teaching, with no limit on t
 ## Download
 
 - Version 1.0.1 for Windows, release on GitHub: https://github.com/aiannuzzo/PRDmethod2D/releases/tag/v1.0.1
-- Official distribution, Zenodo: https://doi.org/10.5281/zenodo.24869073 (version 1.0.1 will be added to this record)
+- Official distribution, Zenodo: https://doi.org/10.5281/zenodo.24869073
 
 | File | SHA-256 |
 |---|---|
